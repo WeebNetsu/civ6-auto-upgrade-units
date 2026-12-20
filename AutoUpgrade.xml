@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Context>
+    <Container ID="AutoUpgradeRoot" Size="full,full" ConsumeMouseOver="0">
+        <GridButton ID="AutoUpgradeButton"
+            Anchor="L,B"
+            Size="120,40"
+            Offset="280,20"
+            Style="TabButton"
+            String="Upgrade Units"
+            ToolTip="Upgrade all eligible units" />
+    </Container>
+</Context>

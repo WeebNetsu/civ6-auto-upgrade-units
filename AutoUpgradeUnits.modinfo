@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d" version="1">
+    <Properties>
+        <Name>Auto Upgrade Units</Name>
+        <Description>Adds a button to automatically upgrade all eligible units.</Description>
+        <Teaser>One-click mass unit upgrade.</Teaser>
+        <Authors>Stephen</Authors>
+        <CompatibleVersions>1.2,2.0</CompatibleVersions>
+        <AffectsSavedGames>0</AffectsSavedGames>
+    </Properties>
+
+    <InGameActions>
+        <AddUserInterfaces id="AutoUpgradeUI">
+            <Properties>
+                <Context>InGame</Context>
+            </Properties>
+            <File>AutoUpgrade.xml</File>
+        </AddUserInterfaces>
+    </InGameActions>
+
+    <Files>
+        <File>AutoUpgrade.xml</File>
+        <File>AutoUpgrade.lua</File>
+    </Files>
+</Mod>
