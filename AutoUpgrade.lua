@@ -47,6 +47,19 @@ end
 
 function Initialize()
     ContextPtr:SetHide(false);
+
+    -- Mod UIs are normally added under /InGame/AdditionalUserInterfaces, which
+    -- renders above every screen and is never bulk-hidden. Reparent our root
+    -- into the HUD container instead so we share the minimap's visibility:
+    -- fullscreen screens draw over the HUD, and InGame's bulk-hide (diplomacy,
+    -- fullscreen map, end-game, popups, etc.) hides the HUD and this button.
+    local hud = ContextPtr:LookUpControl("/InGame/HUD");
+    if (hud ~= nil) then
+        Controls.AutoUpgradeRoot:ChangeParent(hud);
+    else
+        print("AutoUpgrade: could not find /InGame/HUD; keeping default parent");
+    end
+
     Controls.AutoUpgradeButton:RegisterCallback(Mouse.eLClick, OnAutoUpgradeClicked);
 end
 
